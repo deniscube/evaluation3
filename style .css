@@ -1,0 +1,29 @@
+/* Fond de la page */
+body {
+    background-color: lightgray;
+}
+
+/* Sélecteur d'ID */
+#important {
+    font-weight: bold;
+}
+
+/* Sélecteur de classe */
+.italic {
+    font-style: italic;
+}
+
+/* Classe spécifique */
+.item-highlight {
+    color: blue;
+}
+
+/* Sélecteur d'attribut : commence par "a" */
+[class^="a"] {
+    background-color: azure;
+}
+
+/* Sélecteur d'attribut : finit par "date" */
+[class$="date"] {
+    background-color: blueviolet;
+}
